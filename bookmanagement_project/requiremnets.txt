@@ -1,0 +1,4 @@
+install django
+install djangorestframework
+install gunicorn
+install whitenoise
